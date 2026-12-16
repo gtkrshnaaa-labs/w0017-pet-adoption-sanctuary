@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <base href="../" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Adoption | Pawline</title>
+    <meta name="description" content="Design stock pet adoption sanctuary site with animal profiles, adoption process, volunteer visit details, and meet-and-greet tray." />
+    <meta name="author" content="gtkrshnaaa" />
+    <meta name="creator" content="gtkrshnaaa" />
+    <meta name="publisher" content="gtkrshnaaa" />
+    <link rel="author" href="https://github.com/gtkrshnaaa" />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="src/styles/site.css" />
+  </head>
+  <body data-page="process" data-nav="process">
+    <a href="#main-content" class="skip-link">Skip to content</a>
+    <header id="site-header" class="site-header"></header>
+
+    <main id="main-content" class="page-main" tabindex="-1">
+      <section class="page-hero">
+        <p class="eyebrow">How adoption works</p>
+        <h1>A careful hello, then a confident yes.</h1>
+        <p class="lede">Every adoption begins with a meet and greet and a short home chat. We take our time so the match lasts.</p>
+      </section>
+      <section class="section info-section" aria-label="Adoption">
+        <div class="info-block">
+          <h2>The steps</h2>
+          <p>Each step is paced by the animal, especially for shy residents.</p>
+          <div class="info-cards"><article class="info-card"><h3>1. Meet and greet</h3><p>Visit the sanctuary or a foster home for a quiet hello.</p></article><article class="info-card"><h3>2. Home chat</h3><p>We talk routines, fencing, pets, and vet plans.</p></article><article class="info-card"><h3>3. Slow homecoming</h3><p>A trial week with check-in calls before adoption finalises.</p></article></div>
+        </div>
+        <div class="info-block">
+          <h2>What adoption includes</h2>
+          <p>All residents leave with their health check completed, vaccinations up to date, and a starter pack.</p>
+          <ul class="info-list"><li>Vet check and vaccination record</li><li>A small blanket with a familiar smell</li><li>Two follow-up calls in the first month</li></ul>
+        </div>
+        <div class="info-block">
+          <h2>Fees and support</h2>
+          <p>Adoption fees are low and cover a small part of each animal care. We never refuse a match over the fee; ask about our support fund.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer id="site-footer" class="site-footer"></footer>
+    <div id="item-modal" class="modal-backdrop" aria-hidden="true"></div>
+    <div id="tray-drawer" class="drawer-backdrop" aria-hidden="true"></div>
+    <div id="live-toast" class="live-toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+    <script src="src/data/site.data.js" defer></script>
+    <script src="src/data/items.data.js" defer></script>
+    <script src="src/data/blog.data.js" defer></script>
+    <script src="src/state/store.js" defer></script>
+    <script src="src/lib/focus-trap.js" defer></script>
+    <script src="src/components/cards.js" defer></script>
+    <script src="src/components/header.js" defer></script>
+    <script src="src/components/footer.js" defer></script>
+    <script src="src/components/modal.js" defer></script>
+    <script src="src/components/drawer.js" defer></script>
+    <script src="src/pages/home.js" defer></script>
+    <script src="src/pages/catalog.js" defer></script>
+    <script src="src/pages/detail.js" defer></script>
+    <script src="src/pages/journal.js" defer></script>
+    <script src="src/pages/info.js" defer></script>
+    <script src="src/main.js" defer></script>
+  </body>
+</html>

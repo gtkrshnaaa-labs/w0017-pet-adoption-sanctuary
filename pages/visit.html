@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <base href="../" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Visit | Pawline</title>
+    <meta name="description" content="Design stock pet adoption sanctuary site with animal profiles, adoption process, volunteer visit details, and meet-and-greet tray." />
+    <meta name="author" content="gtkrshnaaa" />
+    <meta name="creator" content="gtkrshnaaa" />
+    <meta name="publisher" content="gtkrshnaaa" />
+    <link rel="author" href="https://github.com/gtkrshnaaa" />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="src/styles/site.css" />
+  </head>
+  <body data-page="visit" data-nav="visit">
+    <a href="#main-content" class="skip-link">Skip to content</a>
+    <header id="site-header" class="site-header"></header>
+
+    <main id="main-content" class="page-main" tabindex="-1">
+      <section class="page-hero">
+        <p class="eyebrow">Come and say hello</p>
+        <h1>Find the sanctuary in Willow Yard.</h1>
+        <p class="lede">A small garden, a quiet meeting room, and a team who will take the time to introduce you to the right animal.</p>
+      </section>
+      <section class="section info-section" aria-label="Visit">
+        <div class="info-block">
+          <h2>Opening hours</h2>
+          <p>Tuesday to Sunday from 10:00 to 16:00. Visits are by appointment so the garden stays calm for the animals.</p>
+          <ul class="info-list"><li>Closed Mondays for vet visits</li><li>Meet and greets at 10:30, 13:00, and 14:30</li><li>Volunteer mornings on Saturdays</li></ul>
+        </div>
+        <div class="info-block">
+          <h2>Finding us</h2>
+          <p>12 Willow Yard, down the cobbled lane behind the library. The sanctuary gate is step-free and signed with a painted paw print.</p>
+          <div class="info-cards"><article class="info-card"><h3>Metro</h3><p>Library Square, five minutes on foot.</p></article><article class="info-card"><h3>Bicycle</h3><p>Rack by the side gate.</p></article><article class="info-card"><h3>Bringing treats</h3><p>Ask first if you want to bring food; some residents are on special diets.</p></article></div>
+        </div>
+        <div class="info-block">
+          <h2>Volunteering</h2>
+          <p>Saturday volunteers help with washing blankets, cleaning the garden, and gentle socialising. No experience needed, just a steady, calm manner.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer id="site-footer" class="site-footer"></footer>
+    <div id="item-modal" class="modal-backdrop" aria-hidden="true"></div>
+    <div id="tray-drawer" class="drawer-backdrop" aria-hidden="true"></div>
+    <div id="live-toast" class="live-toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+    <script src="src/data/site.data.js" defer></script>
+    <script src="src/data/items.data.js" defer></script>
+    <script src="src/data/blog.data.js" defer></script>
+    <script src="src/state/store.js" defer></script>
+    <script src="src/lib/focus-trap.js" defer></script>
+    <script src="src/components/cards.js" defer></script>
+    <script src="src/components/header.js" defer></script>
+    <script src="src/components/footer.js" defer></script>
+    <script src="src/components/modal.js" defer></script>
+    <script src="src/components/drawer.js" defer></script>
+    <script src="src/pages/home.js" defer></script>
+    <script src="src/pages/catalog.js" defer></script>
+    <script src="src/pages/detail.js" defer></script>
+    <script src="src/pages/journal.js" defer></script>
+    <script src="src/pages/info.js" defer></script>
+    <script src="src/main.js" defer></script>
+  </body>
+</html>
