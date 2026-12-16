@@ -14,77 +14,55 @@
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="src/styles/site.css" />
   </head>
   <body data-page="home" data-nav="home">
     <a href="#main-content" class="skip-link">Skip to content</a>
     <header id="site-header" class="site-header"></header>
 
-    <main id="main-content" class="page-main" tabindex="-1">
-      <section class="hero" aria-labelledby="hero-title">
-        <div class="hero__inner">
-          <div class="hero__copy">
-            <p class="eyebrow">Neighborhood sanctuary</p>
-            <h1 id="hero-title">A steady home starts with a good hello.</h1>
-            <p class="lede">Pawline is a small adoption sanctuary in a quiet corner of the city, with eight residents in foster homes and a patient team who match people and animals carefully.</p>
-            <div class="hero__actions">
-              <a class="btn btn--primary" href="pages/animals.html">Meet the residents</a>
-              <a class="btn btn--ghost" href="pages/process.html">How adoption works</a>
-            </div>
-          </div>
-          <div class="hero__media" style="--tint: #fbe8bf">
-            <img src="assets/images/items/biscuit-mixed-dog.png" alt="Biscuit" width="720" height="720" decoding="async" />
-            <span class="badge">Gentle walker</span>
-          </div>
+        <main id="main-content" class="page-main" tabindex="-1">
+      <section class="pt-scrap" aria-labelledby="hero-title">
+        <div class="pt-scrap__copy">
+          <p class="eyebrow">Neighborhood sanctuary</p>
+          <h1 id="hero-title">A steady home starts with a good hello.</h1>
+          <p class="lede">Pawline is a small adoption sanctuary in a quiet corner of the city, with eight residents in foster homes and a patient team who match people and animals carefully.</p>
+          <div class="hero__actions"><a class="btn btn--primary" href="pages/animals.html">Meet the residents</a><a class="btn btn--ghost" href="pages/process.html">How adoption works</a></div>
         </div>
+        <figure class="pt-scrap__polaroid" style="--tint: #fbe8bf">
+          <span class="pt-tape pt-tape--top" aria-hidden="true"></span>
+          <img src="assets/images/items/biscuit-mixed-dog.png" alt="Biscuit" width="720" height="720" decoding="async" />
+          <figcaption><strong>Biscuit</strong><span>Gentle walker</span></figcaption>
+        </figure>
+        <ul class="pt-scrap__stats">
+          <li><strong>08</strong><span>residents in foster homes</span></li>
+          <li><strong>42</strong><span>careful matches this year</span></li>
+          <li><strong>Sat</strong><span>volunteer mornings at 10:00</span></li>
+        </ul>
       </section>
-
-      <section class="section" aria-labelledby="featured-title">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow">Featured</p>
-            <h2 id="featured-title">Start with three Pawline picks.</h2>
-          </div>
-          <a class="text-link" href="pages/animals.html">View all</a>
-        </div>
+      <section class="pt-ribbon" aria-label="How to help"><span>Adopt</span><span>Foster</span><span>Volunteer</span><span>Donate blankets</span></section>
+      <section class="pt-wall" aria-labelledby="featured-title">
+        <div class="section-heading"><div><p class="eyebrow">Meet the residents</p><h2 id="featured-title">Start with three Pawline picks.</h2></div><a class="text-link" href="pages/animals.html">See everyone</a></div>
         <div id="featured-grid" class="item-grid item-grid--three"></div>
       </section>
-
-      <section class="story-band" aria-labelledby="story-title">
-        <div class="story-band__inner">
-          <div>
-            <p class="eyebrow">About the Pawline list</p>
-            <h2 id="story-title">A small sanctuary with a long memory.</h2>
-            <p>We take animals from local shelters and owner surrenders, place them in foster homes, and keep them until the right match comes along. No kennel time limits, no rush.</p>
-            <a class="text-link" href="pages/journal.html">Read happy tails</a>
-          </div>
-          <dl class="fact-row"><div><dt>Residents</dt><dd>Eight in foster care</dd></div><div><dt>Visits</dt><dd>By appointment</dd></div><div><dt>Open</dt><dd>Tue to Sun, 10:00</dd></div></dl>
-        </div>
+      <section class="pt-steps" aria-labelledby="pt-steps-title">
+        <div class="pt-steps__head"><p class="eyebrow">From hello to home</p><h2 id="pt-steps-title">Three friendly steps.</h2></div>
+        <ol class="pt-steps__list">
+          <li><span>01</span><h3>Pick a pal</h3><p>Add animals to your list and bring it to the sanctuary for a quiet hello.</p></li>
+          <li><span>02</span><h3>Home chat</h3><p>We talk routines, fencing, other pets, and vet plans over a cup of tea.</p></li>
+          <li><span>03</span><h3>Trial week</h3><p>A slow homecoming with check-in calls before the adoption is final.</p></li>
+        </ol>
       </section>
-
-      <section class="section" aria-labelledby="home-journal-title">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow">Happy tails</p>
-            <h2 id="home-journal-title">Stories from the sanctuary and the sofas after.</h2>
-          </div>
-          <a class="text-link" href="pages/journal.html">Read all notes</a>
-        </div>
+      <section class="pt-journal" aria-labelledby="home-journal-title">
+        <div class="section-heading"><div><p class="eyebrow">Happy tails</p><h2 id="home-journal-title">Stories from the sanctuary and the sofas after.</h2></div><a class="text-link" href="pages/journal.html">More happy tails</a></div>
         <div id="journal-preview" class="journal-preview"></div>
       </section>
-
-      <section class="visit-band" aria-labelledby="visit-title">
-        <div class="visit-band__inner">
-          <div>
-            <p class="eyebrow">Visit</p>
-            <h2 id="visit-title">Come for a coffee and a quiet hello.</h2>
-            <p>Visit the garden room for a meet and greet, or join a Saturday volunteer morning. Bring treats and patience.</p>
-          </div>
-          <div class="visit-band__meta">
-            <div><span>Visit hours</span><strong>Tue to Sun, 10:00 - 16:00</strong></div><div><span>Sanctuary</span><strong>12 Willow Yard</strong></div>
-            <a class="btn btn--primary btn--sm" href="pages/visit.html">Plan a visit</a>
-          </div>
+      <section class="pt-visit" aria-labelledby="visit-title">
+        <div class="pt-visit__flyer">
+          <p class="eyebrow">Come say hello</p>
+          <h2 id="visit-title">Come for a coffee and a quiet hello.</h2>
+          <p>Visit the garden room for a meet and greet, or join a Saturday volunteer morning. Bring treats and patience.</p>
+          <div class="pt-visit__meta"><div><span>Visit hours</span><strong>Tue to Sun, 10:00 - 16:00</strong></div><div><span>Sanctuary</span><strong>12 Willow Yard</strong></div><a class="btn btn--primary btn--sm" href="pages/visit.html">Plan a visit</a></div>
         </div>
       </section>
     </main>
