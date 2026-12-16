@@ -26,16 +26,16 @@
     "title": "Pawline Pet Adoption Sanctuary complete site from PRD",
     "summary": "Design stock pet adoption sanctuary site with animal profiles, adoption process, volunteer visit details, and meet-and-greet tray.",
     "status": "verified",
-    "revision": 1,
-    "created_at": "2026-12-16T12:39:31.382747Z",
-    "sealed_at": "2026-12-16T12:39:31.382747Z"
+    "revision": 2,
+    "created_at": "2026-12-16T21:58:57.405191Z",
+    "sealed_at": "2026-12-16T21:58:57.405191Z"
   },
   "project": {
     "name": "Pawline Pet Adoption Sanctuary",
     "path": "w0017-pet-adoption-sanctuary",
     "branch": "devv",
-    "commit": "cd131c64c96792ea78f821dab8bce1aac3bfcf22",
-    "task_file": "tasks/003-unique-original-redesign.md"
+    "commit": "85d043ec0da632abd1ee9b552a9b1b7bbd9de7f1",
+    "task_file": "tasks/003-redesign-unique-layout-and-sections.md"
   },
   "environment": {
     "delivery": "Static site plus Docker nginx bundle",
@@ -50,8 +50,8 @@
   "tests": {
     "command": "npx playwright test --config tests/playwright.config.js",
     "spec": "tests/e2e/site.spec.js",
-    "expected": 11,
-    "passed": 11,
+    "expected": 10,
+    "passed": 10,
     "failed": 0,
     "flaky": 0
   },
@@ -76,7 +76,7 @@
     {
       "id": "home-desktop",
       "file": "01-home-desktop.jpg",
-      "relativePath": "screenshots/run-001/01-home-desktop.jpg",
+      "relativePath": "screenshots/run-002/01-home-desktop.jpg",
       "state": "desktop",
       "page": "/",
       "feature": "home",
@@ -90,13 +90,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "aac4bd20d3c1fa21de06afb4ee03426f800e4205f77bfe0d35f3bb60d022e4a9",
-      "bytes": 349028
+      "sha256": "d1a32c2a7023c66d96a254245c91e16ad7682f2be97153b3ac1a4ad71dfb2a46",
+      "bytes": 371573
     },
     {
       "id": "home-mobile",
       "file": "02-home-mobile.jpg",
-      "relativePath": "screenshots/run-001/02-home-mobile.jpg",
+      "relativePath": "screenshots/run-002/02-home-mobile.jpg",
       "state": "mobile",
       "page": "/",
       "feature": "home",
@@ -110,13 +110,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "bb0de698b238947161a0a43f41061ad6429117678389c384b14f854af373ba7d",
-      "bytes": 257116
+      "sha256": "08caed2b364779c85032d86b33d20c408ccc9c69c56ccecabb32b71909b5d9ac",
+      "bytes": 290192
     },
     {
       "id": "catalog-desktop",
       "file": "03-catalog-desktop.jpg",
-      "relativePath": "screenshots/run-001/03-catalog-desktop.jpg",
+      "relativePath": "screenshots/run-002/03-catalog-desktop.jpg",
       "state": "desktop",
       "page": "/pages/animals.html",
       "feature": "catalog",
@@ -130,13 +130,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "651132f2020a0c3b196fb789db39e55a97475165f30a16173d7b45827127d972",
-      "bytes": 270030
+      "sha256": "a6a8650a22a79cd04df964b9101a77679bfbed85f7e3ccb3cf886cc88cb29b0b",
+      "bytes": 233657
     },
     {
       "id": "catalog-mobile",
       "file": "04-catalog-mobile.jpg",
-      "relativePath": "screenshots/run-001/04-catalog-mobile.jpg",
+      "relativePath": "screenshots/run-002/04-catalog-mobile.jpg",
       "state": "mobile",
       "page": "/pages/animals.html",
       "feature": "catalog",
@@ -150,13 +150,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "b9f7c827f06e745daa593a81b0115c906f7cd3e126cd4bea7666ec00171b38af",
-      "bytes": 216128
+      "sha256": "e51d2bafa0f940267ce88181f291a17765684de966c3cb8f883b7da68a5c99a0",
+      "bytes": 209648
     },
     {
       "id": "catalog-search-results",
       "file": "05-catalog-search-results.jpg",
-      "relativePath": "screenshots/run-001/05-catalog-search-results.jpg",
+      "relativePath": "screenshots/run-002/05-catalog-search-results.jpg",
       "state": "search results",
       "page": "/pages/animals.html",
       "feature": "search",
@@ -170,13 +170,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "3f06ea0febc8d11da0cf2c2412e990c7df6b22c1bc662ca12822febe5e1d7fb6",
-      "bytes": 114572
+      "sha256": "2f74c7edf875b7e0cbef74603b39b9caf0cef0cbb22ebb9a89733d2285753db8",
+      "bytes": 106171
     },
     {
       "id": "catalog-filter",
       "file": "06-catalog-filter.jpg",
-      "relativePath": "screenshots/run-001/06-catalog-filter.jpg",
+      "relativePath": "screenshots/run-002/06-catalog-filter.jpg",
       "state": "filter applied",
       "page": "/pages/animals.html",
       "feature": "filter",
@@ -190,13 +190,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "7aa6dc46b42061a02b9b2457509376aa9aaefa82d34970b522aa313d2b2ccf1b",
-      "bytes": 156091
+      "sha256": "792c2275bc9d19a1413a729c346de081c3aa9496403f130012aeb82f26c3a21f",
+      "bytes": 143090
     },
     {
       "id": "catalog-empty-state",
       "file": "07-catalog-empty-state.jpg",
-      "relativePath": "screenshots/run-001/07-catalog-empty-state.jpg",
+      "relativePath": "screenshots/run-002/07-catalog-empty-state.jpg",
       "state": "empty state",
       "page": "/pages/animals.html",
       "feature": "search",
@@ -210,13 +210,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "06884eae8edae384597dbaceb19063af85c380cf866d17f8c635507a7997c53c",
-      "bytes": 112693
+      "sha256": "40c4931fb56d252ba5cac81358d377784804446331f5a50e38392d218bc6e0a0",
+      "bytes": 103668
     },
     {
       "id": "catalog-quick-look-modal",
       "file": "08-catalog-quick-look-modal.jpg",
-      "relativePath": "screenshots/run-001/08-catalog-quick-look-modal.jpg",
+      "relativePath": "screenshots/run-002/08-catalog-quick-look-modal.jpg",
       "state": "modal open",
       "page": "/pages/animals.html",
       "feature": "quick look dialog",
@@ -230,13 +230,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "e19ff2b6566abaf10ef71f061b2537faefe7c413a40f40918baabc38a3506243",
-      "bytes": 67668
+      "sha256": "2d472ef4bc76bb8968d4124c0085c39c9adfc8d5dc579033f9af3e6a9ce43e6a",
+      "bytes": 133235
     },
     {
       "id": "tray-empty-desktop",
       "file": "09-tray-empty-desktop.jpg",
-      "relativePath": "screenshots/run-001/09-tray-empty-desktop.jpg",
+      "relativePath": "screenshots/run-002/09-tray-empty-desktop.jpg",
       "state": "empty drawer",
       "page": "/pages/animals.html",
       "feature": "tray drawer",
@@ -250,13 +250,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "01a72e82abee878d684ef0ffd2ea73b2d6813d116c2e29217637b37200f02907",
-      "bytes": 60497
+      "sha256": "a5ec1563d2a3b2e3e7a49689b99bec0bd795b56227c3d4e3a13e2846851db0b8",
+      "bytes": 120301
     },
     {
       "id": "tray-filled-desktop",
       "file": "10-tray-filled-desktop.jpg",
-      "relativePath": "screenshots/run-001/10-tray-filled-desktop.jpg",
+      "relativePath": "screenshots/run-002/10-tray-filled-desktop.jpg",
       "state": "filled drawer",
       "page": "/pages/animals.html",
       "feature": "tray drawer",
@@ -270,13 +270,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "a11cba73f01a427a7eb05eddce82e9e086c0eec2d96907b23c6d219ccd0894d8",
-      "bytes": 59090
+      "sha256": "4fdaee5398c45f32f5e8bbe6515d3800ec2987bd3c3869aedc1575dbd2c47ecf",
+      "bytes": 117883
     },
     {
       "id": "catalog-favorites",
       "file": "11-catalog-favorites.jpg",
-      "relativePath": "screenshots/run-001/11-catalog-favorites.jpg",
+      "relativePath": "screenshots/run-002/11-catalog-favorites.jpg",
       "state": "favorite saved",
       "page": "/pages/animals.html",
       "feature": "favorites",
@@ -290,13 +290,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "5497d0567a22b3bb7281b8e64dc41248b7ce74afaf755c1339a13f29ea78ee5d",
-      "bytes": 270972
+      "sha256": "750712902ce619b802413d76ccf3e034da5f9654e0d4b53a8d88d1746210038f",
+      "bytes": 233690
     },
     {
       "id": "detail-desktop",
       "file": "12-detail-desktop.jpg",
-      "relativePath": "screenshots/run-001/12-detail-desktop.jpg",
+      "relativePath": "screenshots/run-002/12-detail-desktop.jpg",
       "state": "desktop",
       "page": "/pages/animals/biscuit-mixed-dog.html",
       "feature": "item detail",
@@ -310,13 +310,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "2e5b50425ea513c290819b6952b586fe2c17dd21576af979126a12d90836ef1d",
-      "bytes": 219307
+      "sha256": "ada830e7f2ebba1d4144d6b541c0e281f262262292f1e5dccc15bf48d725fbbd",
+      "bytes": 228687
     },
     {
       "id": "detail-mobile",
       "file": "13-detail-mobile.jpg",
-      "relativePath": "screenshots/run-001/13-detail-mobile.jpg",
+      "relativePath": "screenshots/run-002/13-detail-mobile.jpg",
       "state": "mobile",
       "page": "/pages/animals/biscuit-mixed-dog.html",
       "feature": "item detail",
@@ -330,13 +330,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "ce2a6b21f7f6dd03c558aab37708b639bc6f760b21e05b89abda1c6d9ff34a34",
-      "bytes": 183020
+      "sha256": "755f857b7a01af786837fc3b796ffd4d0f3589e236814ed7ac550d1c852ef435",
+      "bytes": 179389
     },
     {
       "id": "journal-index",
       "file": "14-journal-index.jpg",
-      "relativePath": "screenshots/run-001/14-journal-index.jpg",
+      "relativePath": "screenshots/run-002/14-journal-index.jpg",
       "state": "desktop",
       "page": "/pages/journal.html",
       "feature": "journal index",
@@ -350,13 +350,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "fe6b5b19ff987bcb6c7307c16408f231eca5e35540710b1c5db291b3af48b5dd",
-      "bytes": 190320
+      "sha256": "3ba454c269ab5f31185c228a19793d7ec91fa7cf0ff1b6eeb11efc3796b99c2a",
+      "bytes": 187051
     },
     {
       "id": "journal-post",
       "file": "15-journal-post.jpg",
-      "relativePath": "screenshots/run-001/15-journal-post.jpg",
+      "relativePath": "screenshots/run-002/15-journal-post.jpg",
       "state": "desktop",
       "page": "/pages/journal/biscuits-first-week.html",
       "feature": "journal article",
@@ -370,13 +370,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "195c7186a9acc96270298fa338abf53a55d97f2a71cc91d82b32a35a75ab3be5",
-      "bytes": 133081
+      "sha256": "33d83ff08442ab6fc75da2d3d83ed9efb8e323207fe45be9ef975a9b0cbbc525",
+      "bytes": 152731
     },
     {
       "id": "process-desktop",
       "file": "16-process-desktop.jpg",
-      "relativePath": "screenshots/run-001/16-process-desktop.jpg",
+      "relativePath": "screenshots/run-002/16-process-desktop.jpg",
       "state": "desktop",
       "page": "/pages/process.html",
       "feature": "process",
@@ -390,13 +390,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "8b674d1c69f370f9cf7684f546a5b964f34d906cc93ca0a5491221f8140ef95a",
-      "bytes": 149603
+      "sha256": "97ac746bf472aa47669102426cedb12fca8d6c9f450253edd50491ec604b31a6",
+      "bytes": 141595
     },
     {
       "id": "visit-desktop",
       "file": "17-visit-desktop.jpg",
-      "relativePath": "screenshots/run-001/17-visit-desktop.jpg",
+      "relativePath": "screenshots/run-002/17-visit-desktop.jpg",
       "state": "desktop",
       "page": "/pages/visit.html",
       "feature": "visit",
@@ -410,20 +410,20 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "4e3717fbb1148ce20bebed08e16a7733521f6e0ad4a17bbc1f22a96fa423ff0c",
-      "bytes": 150000
+      "sha256": "12760faa150f5c29562ee3e3a1d297d977939df49f710374d75f8c5bddb18fa7",
+      "bytes": 142531
     }
   ],
   "latest": {
-    "runId": "run-001",
-    "revision": 1,
+    "runId": "run-002",
+    "revision": 2,
     "status": "verified",
     "packageScore": 100,
     "score": 100,
-    "runAt": "2026-12-16T12:39:31.382747Z",
-    "markdownSha256": "a3bba22f5ff456b7fe209ad5a4409ece3cb68f687c4fb5ab376fbe9595c50e4c",
-    "pdfSha256": "ceceaf54be56850a15b1dc010cd3220bbb36edde82f23d98addc7957e665d49c",
-    "seal": "971b2e4066e605c7b50aca0020853b1ea666b73ee3ed337e12e567a33d82eacc"
+    "runAt": "2026-12-16T21:58:57.405191Z",
+    "markdownSha256": "8f93ea4198e58d4b14d5f9e1cfcf1e496ae86ff6eafeada4fa7ba166c37a1a21",
+    "pdfSha256": "03ab462ebdc3877a74322edd812c643bcf77ffb4a2a449549ef54f9de53a153d",
+    "seal": "3e391a08be0bddd2361785e30c2399616131a3430cb6941edaa310f6c86d29dc"
   },
   "summary": {
     "total": 17,
@@ -442,11 +442,19 @@
       "runId": "run-001",
       "date": "2026-12-16T12:39:31.382747Z",
       "summary": "Initial sealed verification package with 17 reviewed screenshots."
+    },
+    {
+      "revision": 2,
+      "status": "verified",
+      "score": 100,
+      "runId": "run-002",
+      "date": "2026-12-16T21:58:57.405191Z",
+      "summary": "Revision 2 replaces the shared template with a bespoke original design and recaptures 17 reviewed screenshots."
     }
   ],
   "seal": {
     "algorithm": "sha256",
-    "digest": "971b2e4066e605c7b50aca0020853b1ea666b73ee3ed337e12e567a33d82eacc",
+    "digest": "3e391a08be0bddd2361785e30c2399616131a3430cb6941edaa310f6c86d29dc",
     "covers": "scope, run, revision, status, package score, screenshot hashes and scores"
   }
 }

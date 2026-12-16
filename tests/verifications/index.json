@@ -1,15 +1,15 @@
 {
   "schema": "verification-index/v1",
   "project": "Pawline Pet Adoption Sanctuary",
-  "updated_at": "2026-12-16T12:39:32.363894Z",
+  "updated_at": "2026-12-16T21:58:58.702153Z",
   "packages": [
     {
       "id": "task-002-pet-adoption-sanctuary",
       "path": "tasks/task-002-pet-adoption-sanctuary",
       "status": "verified",
-      "revision": 1,
+      "revision": 2,
       "score": 100,
-      "seal": "971b2e4066e605c7b50aca0020853b1ea666b73ee3ed337e12e567a33d82eacc"
+      "seal": "3e391a08be0bddd2361785e30c2399616131a3430cb6941edaa310f6c86d29dc"
     }
   ]
 }

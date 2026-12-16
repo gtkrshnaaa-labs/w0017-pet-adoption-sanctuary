@@ -2,16 +2,16 @@
   "schema": "verification-global-manifest/v2",
   "status": "verified",
   "score": 100,
-  "updated_at": "2026-12-16T12:39:32.363894Z",
+  "updated_at": "2026-12-16T21:58:58.702153Z",
   "project": "Pawline Pet Adoption Sanctuary",
   "packages": [
     {
       "id": "task-002-pet-adoption-sanctuary",
       "path": "tasks/task-002-pet-adoption-sanctuary",
-      "revision": 1,
+      "revision": 2,
       "score": 100,
       "evidence": "17/17",
-      "seal": "971b2e4066e605c7b50aca0020853b1ea666b73ee3ed337e12e567a33d82eacc"
+      "seal": "3e391a08be0bddd2361785e30c2399616131a3430cb6941edaa310f6c86d29dc"
     }
   ],
   "totals": {
@@ -22,5 +22,5 @@
     "tests_total": 11,
     "accessibility_violations": 0
   },
-  "seal": "54ffafd04f8dd688f5db465e8b9956be63f098ec71ba8123298e289c1b383737"
+  "seal": "b7bfd5baabf0513920b2d907fed837ebfbfb6036d1a78b412f66a2e9065fe6d3"
 }
