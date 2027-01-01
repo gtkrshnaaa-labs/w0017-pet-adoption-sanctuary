@@ -19,8 +19,8 @@
       "Quiet adults",
       "Foster home, North"
     ],
-    "tint": "#fbe8bf",
-    "image": "assets/images/items/biscuit-mixed-dog.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/biscuit-mixed-dog.jpg",
     "facts": [
       [
         "Species",
@@ -77,8 +77,8 @@
       "Quiet home",
       "Foster home, East"
     ],
-    "tint": "#fde3d5",
-    "image": "assets/images/items/miso-pair-cats.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/miso-pair-cats.jpg",
     "facts": [
       [
         "Species",
@@ -135,8 +135,8 @@
       "Gentle kids 8+",
       "Sanctuary garden"
     ],
-    "tint": "#ddeccb",
-    "image": "assets/images/items/clover-rabbit.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/clover-rabbit.jpg",
     "facts": [
       [
         "Species",
@@ -193,8 +193,8 @@
       "Adults or teens",
       "Foster home, South"
     ],
-    "tint": "#dcefe9",
-    "image": "assets/images/items/pepper-cockatiel.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/pepper-cockatiel.jpg",
     "facts": [
       [
         "Species",
@@ -251,8 +251,8 @@
       "Active teens+",
       "Foster home, West"
     ],
-    "tint": "#fbe4c8",
-    "image": "assets/images/items/noodle-whippet.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/noodle-whippet.jpg",
     "facts": [
       [
         "Species",
@@ -309,8 +309,8 @@
       "Most homes",
       "Foster home, East"
     ],
-    "tint": "#fde0c7",
-    "image": "assets/images/items/marmalade-cat.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/marmalade-cat.jpg",
     "facts": [
       [
         "Species",
@@ -367,8 +367,8 @@
       "Gentle arms",
       "Foster home, North"
     ],
-    "tint": "#e3eccc",
-    "image": "assets/images/items/gizmo-guinea.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/gizmo-guinea.jpg",
     "facts": [
       [
         "Species",
@@ -425,8 +425,8 @@
       "Quiet homes",
       "Foster home, South"
     ],
-    "tint": "#f8e6d2",
-    "image": "assets/images/items/daisy-senior-dog.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/daisy-senior-dog.jpg",
     "facts": [
       [
         "Species",

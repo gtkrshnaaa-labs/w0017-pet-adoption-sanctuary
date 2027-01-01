@@ -15,7 +15,7 @@
       "By day five he was asleep on the rug before breakfast and had learned the sound of the lead hook. His new family sent us three photos and a video of his tail."
     ],
     "related": "biscuit-mixed-dog",
-    "image": "assets/images/items/biscuit-mixed-dog.png"
+    "image": "assets/images/items/biscuit-mixed-dog.jpg"
   },
   {
     "slug": "reading-cat-body-language",
@@ -30,7 +30,7 @@
       "A slow blink is a friendly smile in cat. A tail flick is a request for space, so pause and try again later."
     ],
     "related": "miso-pair-cats",
-    "image": "assets/images/items/miso-pair-cats.png"
+    "image": "assets/images/items/miso-pair-cats.jpg"
   },
   {
     "slug": "foster-home-reset",
@@ -45,7 +45,7 @@
       "We keep visitors away for the first forty-eight hours. The goal is a calm landing, not a busy welcome."
     ],
     "related": "clover-rabbit",
-    "image": "assets/images/items/clover-rabbit.png"
+    "image": "assets/images/items/clover-rabbit.jpg"
   },
   {
     "slug": "harness-training-a-whippet",
@@ -60,7 +60,7 @@
       "Each short session ended while he was still comfortable. By the end of the week he was sitting by the hook waiting for it."
     ],
     "related": "noodle-whippet",
-    "image": "assets/images/items/noodle-whippet.png"
+    "image": "assets/images/items/noodle-whippet.jpg"
   }
 ];
 })(window.PawlineApp = window.PawlineApp || {});

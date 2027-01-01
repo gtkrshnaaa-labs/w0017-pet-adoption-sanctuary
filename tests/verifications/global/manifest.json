@@ -1,26 +1,64 @@
 {
-  "schema": "verification-global-manifest/v2",
-  "status": "verified",
-  "score": 100,
-  "updated_at": "2026-12-16T21:58:58.702153Z",
-  "project": "Pawline Pet Adoption Sanctuary",
-  "packages": [
+  "project": "w0017-pet-adoption-sanctuary",
+  "designSystem": "default-monochrome-light",
+  "generatedAt": "2027-01-01T09:06:16.655Z",
+  "screenshots": [
     {
-      "id": "task-002-pet-adoption-sanctuary",
-      "path": "tasks/task-002-pet-adoption-sanctuary",
-      "revision": 2,
-      "score": 100,
-      "evidence": "17/17",
-      "seal": "3e391a08be0bddd2361785e30c2399616131a3430cb6941edaa310f6c86d29dc"
+      "id": "01",
+      "file": "screenshots/w0017-pet-adoption-sanctuary/01-home-hero-desktop.jpg",
+      "label": "Home Hero (Desktop 1440x900)",
+      "bytes": 134564,
+      "sha256": "778c7b5629872ae9361411ce8ccfb3c1877c53d6961af1a80f9a4290c9be2174"
+    },
+    {
+      "id": "02",
+      "file": "screenshots/w0017-pet-adoption-sanctuary/02-home-full-desktop.jpg",
+      "label": "Home Full Page (Desktop)",
+      "bytes": 449662,
+      "sha256": "df55d3fa1dd08ec3d47269713cd91fb6626e2e0bac0fee7cd67add4762bbacb5"
+    },
+    {
+      "id": "03",
+      "file": "screenshots/w0017-pet-adoption-sanctuary/03-catalog-desktop.jpg",
+      "label": "Catalog (pages/animals.html)",
+      "bytes": 298139,
+      "sha256": "4cde3203aac675c50f9c1eee0be05ed16628db4db4ae054dffa7b974cd71298d"
+    },
+    {
+      "id": "04",
+      "file": "screenshots/w0017-pet-adoption-sanctuary/05-detail-desktop.jpg",
+      "label": "Item Detail (Biscuit)",
+      "bytes": 296356,
+      "sha256": "b32fe82b87889f9f8e1744d322e497afa015d695b99d2465a94de9252435bdd6"
+    },
+    {
+      "id": "05",
+      "file": "screenshots/w0017-pet-adoption-sanctuary/06-journal-desktop.jpg",
+      "label": "Journal Index (pages/journal.html)",
+      "bytes": 244425,
+      "sha256": "960d21daafac5798fc126d33d35bba00ffc68f4b335e265e423288858df3b941"
+    },
+    {
+      "id": "06",
+      "file": "screenshots/w0017-pet-adoption-sanctuary/07-article-desktop.jpg",
+      "label": "Journal Article (pages/journal/biscuits-first-week.html)",
+      "bytes": 204786,
+      "sha256": "a2d70c4232a7a22567f3802be08caea065cf4949bb574e022d0ba4ba3b144a63"
+    },
+    {
+      "id": "07",
+      "file": "screenshots/w0017-pet-adoption-sanctuary/08-home-hero-mobile.jpg",
+      "label": "Home Hero (Mobile 390x844)",
+      "bytes": 60381,
+      "sha256": "ed0c56199fd79c0fc8afa3f67ad35ab0b8140cf604a67c35b690c013d604e2af"
+    },
+    {
+      "id": "08",
+      "file": "screenshots/w0017-pet-adoption-sanctuary/09-home-full-mobile.jpg",
+      "label": "Home Full Page (Mobile)",
+      "bytes": 358325,
+      "sha256": "c16d506ce7921db2c3a6fd9f76bf547edb4298c17b4ab96b55a8bf6e20c3f2fb"
     }
   ],
-  "totals": {
-    "sealed_packages": 1,
-    "packages_at_100": 1,
-    "evidence_passed": 17,
-    "tests_passed": 11,
-    "tests_total": 11,
-    "accessibility_violations": 0
-  },
-  "seal": "b7bfd5baabf0513920b2d907fed837ebfbfb6036d1a78b412f66a2e9065fe6d3"
+  "browserErrors": []
 }

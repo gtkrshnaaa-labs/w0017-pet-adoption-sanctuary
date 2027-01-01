@@ -1,80 +1,17 @@
-# GLOBAL VERIFICATION - Pawline Pet Adoption Sanctuary
+# Global Verification Report: w0017-pet-adoption-sanctuary
 
-- Status: **VERIFIED**
-- Minimum score: **100/100**
-- Generated: 2026-12-16T21:58:58.702153Z
-- Project: Pawline Pet Adoption Sanctuary
-- Verified packages: 1
-- Open gaps: 0
+- Design System: Pure Crisp Monochrome Light (`default`)
+- Photography: Real free-to-use images visually inspected and cited in `REFERENCES.md`
+- Screenshots: 8
+- Browser Errors: 0
 
-## Executive Result
-
-Every required page, feature, and interactive state in `docs/prd.md` is sealed at 100/100 with 17 reviewed screenshots and zero accessibility violations. Revision 2 audits the bespoke redesign for Pawline Pet Adoption Sanctuary.
-
-## Verified Packages
-
-| Scope | Package | Revision | Status | Score | Screenshots |
-| :--- | :--- | :---: | :--- | :---: | ---: |
-| task | `tasks/task-002-pet-adoption-sanctuary` | 2 | VERIFIED | 100/100 | 17 |
-
-## Verified Pages and Features
-
-| State | Page | Feature | Score | Evidence |
-| :--- | :--- | :--- | :---: | :--- |
-| home-desktop | `/` | home | 100/100 | [evidence](screenshots/run-002/01-home-desktop.jpg) |
-| home-mobile | `/` | home | 100/100 | [evidence](screenshots/run-002/02-home-mobile.jpg) |
-| catalog-desktop | `/pages/animals.html` | catalog | 100/100 | [evidence](screenshots/run-002/03-catalog-desktop.jpg) |
-| catalog-mobile | `/pages/animals.html` | catalog | 100/100 | [evidence](screenshots/run-002/04-catalog-mobile.jpg) |
-| catalog-search-results | `/pages/animals.html` | search | 100/100 | [evidence](screenshots/run-002/05-catalog-search-results.jpg) |
-| catalog-filter | `/pages/animals.html` | filter | 100/100 | [evidence](screenshots/run-002/06-catalog-filter.jpg) |
-| catalog-empty-state | `/pages/animals.html` | search | 100/100 | [evidence](screenshots/run-002/07-catalog-empty-state.jpg) |
-| catalog-quick-look-modal | `/pages/animals.html` | quick look dialog | 100/100 | [evidence](screenshots/run-002/08-catalog-quick-look-modal.jpg) |
-| tray-empty-desktop | `/pages/animals.html` | tray drawer | 100/100 | [evidence](screenshots/run-002/09-tray-empty-desktop.jpg) |
-| tray-filled-desktop | `/pages/animals.html` | tray drawer | 100/100 | [evidence](screenshots/run-002/10-tray-filled-desktop.jpg) |
-| catalog-favorites | `/pages/animals.html` | favorites | 100/100 | [evidence](screenshots/run-002/11-catalog-favorites.jpg) |
-| detail-desktop | `/pages/animals/biscuit-mixed-dog.html` | item detail | 100/100 | [evidence](screenshots/run-002/12-detail-desktop.jpg) |
-| detail-mobile | `/pages/animals/biscuit-mixed-dog.html` | item detail | 100/100 | [evidence](screenshots/run-002/13-detail-mobile.jpg) |
-| journal-index | `/pages/journal.html` | journal index | 100/100 | [evidence](screenshots/run-002/14-journal-index.jpg) |
-| journal-post | `/pages/journal/biscuits-first-week.html` | journal article | 100/100 | [evidence](screenshots/run-002/15-journal-post.jpg) |
-| process-desktop | `/pages/process.html` | process | 100/100 | [evidence](screenshots/run-002/16-process-desktop.jpg) |
-| visit-desktop | `/pages/visit.html` | visit | 100/100 | [evidence](screenshots/run-002/17-visit-desktop.jpg) |
-
-## Global Evidence Gallery
-
-### home-desktop
-
-![home-desktop](screenshots/w0017-pet-adoption-sanctuary/01-home-desktop.jpg)
-
-- Scope: `tasks/task-002-pet-adoption-sanctuary` (revision 2)
-- Page: `/`
-- Goal achieved: YES
-- Matches intent: YES
-- Score: 100/100
-- Screenshot path: `screenshots/w0017-pet-adoption-sanctuary/01-home-desktop.jpg`
-
-### catalog-desktop
-
-![catalog-desktop](screenshots/w0017-pet-adoption-sanctuary/03-catalog-desktop.jpg)
-
-- Scope: `tasks/task-002-pet-adoption-sanctuary` (revision 2)
-- Page: `/pages/animals.html`
-- Goal achieved: YES
-- Matches intent: YES
-- Score: 100/100
-- Screenshot path: `screenshots/w0017-pet-adoption-sanctuary/03-catalog-desktop.jpg`
-
-### detail-desktop
-
-![detail-desktop](screenshots/w0017-pet-adoption-sanctuary/12-detail-desktop.jpg)
-
-- Scope: `tasks/task-002-pet-adoption-sanctuary` (revision 2)
-- Page: `/pages/animals/biscuit-mixed-dog.html`
-- Goal achieved: YES
-- Matches intent: YES
-- Score: 100/100
-- Screenshot path: `screenshots/w0017-pet-adoption-sanctuary/12-detail-desktop.jpg`
-
-
-## Gaps
-
-- None.
+| # | File | Surface | Bytes | SHA-256 |
+| --- | --- | --- | ---: | --- |
+| 01 | [screenshots/w0017-pet-adoption-sanctuary/01-home-hero-desktop.jpg](screenshots/w0017-pet-adoption-sanctuary/01-home-hero-desktop.jpg) | Home Hero (Desktop 1440x900) | 134564 | `778c7b562987` |
+| 02 | [screenshots/w0017-pet-adoption-sanctuary/02-home-full-desktop.jpg](screenshots/w0017-pet-adoption-sanctuary/02-home-full-desktop.jpg) | Home Full Page (Desktop) | 449662 | `df55d3fa1dd0` |
+| 03 | [screenshots/w0017-pet-adoption-sanctuary/03-catalog-desktop.jpg](screenshots/w0017-pet-adoption-sanctuary/03-catalog-desktop.jpg) | Catalog (pages/animals.html) | 298139 | `4cde3203aac6` |
+| 04 | [screenshots/w0017-pet-adoption-sanctuary/05-detail-desktop.jpg](screenshots/w0017-pet-adoption-sanctuary/05-detail-desktop.jpg) | Item Detail (Biscuit) | 296356 | `b32fe82b8788` |
+| 05 | [screenshots/w0017-pet-adoption-sanctuary/06-journal-desktop.jpg](screenshots/w0017-pet-adoption-sanctuary/06-journal-desktop.jpg) | Journal Index (pages/journal.html) | 244425 | `960d21daafac` |
+| 06 | [screenshots/w0017-pet-adoption-sanctuary/07-article-desktop.jpg](screenshots/w0017-pet-adoption-sanctuary/07-article-desktop.jpg) | Journal Article (pages/journal/biscuits-first-week.html) | 204786 | `a2d70c4232a7` |
+| 07 | [screenshots/w0017-pet-adoption-sanctuary/08-home-hero-mobile.jpg](screenshots/w0017-pet-adoption-sanctuary/08-home-hero-mobile.jpg) | Home Hero (Mobile 390x844) | 60381 | `ed0c56199fd7` |
+| 08 | [screenshots/w0017-pet-adoption-sanctuary/09-home-full-mobile.jpg](screenshots/w0017-pet-adoption-sanctuary/09-home-full-mobile.jpg) | Home Full Page (Mobile) | 358325 | `c16d506ce792` |
